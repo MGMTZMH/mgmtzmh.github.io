@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><rect width="60" height="60" rx="10" fill="#123e42"/><g transform="translate(6 10)" color="white"><path fill="none" stroke="white" stroke-width="3.5" d="M3 35V5l12 18L27 5v17M19 16h25L29 35h16"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#12484a" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round">
+  <title>Line portrait of Muhan Zhang</title>
+  <style>
+    .tiny{display:none}
+    @media(max-width:32px){.fine{display:none}.tiny{display:inline}}
+    @media(prefers-color-scheme:dark) and (max-width:32px){.tiny{stroke:#e6fffa}.tiny .ink{fill:#e6fffa}}
+  </style>
+  <g class="fine">
+    <path d="M5 93Q6 87 15 84L32 77 37 71V63M67 67 68 76 79 81Q92 85 94 93"/>
+    <path d="M33 77 41 96M67 76 60 96M36 72 55 86 67 74M41 92 49 82M61 81 65 86"/>
+    <path fill="#12484a" stroke="none" d="M48 87 54 84 60 87 57 92 58 98H49L51 92Z"/>
+    <path d="M27 41Q22 35 19 42C17 48 24 57 30 56M28 47C29 60 39 67 51 71 58 73 68 71 72 65Q76 59 76 48M76 40Q84 33 83 43C83 47 79 52 76 53"/>
+    <path stroke-width="2.4" d="M24 44 27 48M43 69l.2.2"/>
+    <path fill="#12484a" stroke="none" d="M26 43Q20 34 20 23 20 15 27 10L24 10Q34 3 44 4L41 2Q61 0 73 11C80 18 80 29 77 41L73 28Q68 21 59 20L63 23Q51 19 41 20L44 22Q38 20 34 22 30 25 29 34L28 44Z"/>
+    <path stroke="#fffefa" stroke-width="2.3" d="M33 12Q44 6 58 11M48 13Q57 12 65 16"/>
+    <path d="M36 36Q42 32 49 35M60 35Q66 31 71 35"/>
+    <path stroke-width="2.6" d="M37 41Q43 38 48 41M60 41Q65 37 70 40M55 43 56 51 53 52M48 59Q56 60 63 57"/>
+    <path stroke-width="4.2" d="M43 41v.5M65 40v.5"/>
+  </g>
+  <g class="tiny" stroke-width="6">
+    <path d="M24 40Q19 75 49 83 78 87 80 43M13 96 34 84M68 84 87 96"/>
+    <path class="ink" fill="#12484a" d="M21 44Q8 4 49 6 86 5 81 42L72 27 33 24Z"/>
+    <path d="M40 46h1M65 46h1M46 63Q55 66 63 62"/>
+  </g>
+</svg>
